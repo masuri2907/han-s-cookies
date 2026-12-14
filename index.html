@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Han's Cookies | Premium Homemade Cookies Malaysia</title>
+  <meta name="description" content="Han's Cookies: premium homemade cookies in Malaysia. Chocolate chip cookies, cookie gift boxes, Biskut Raya and corporate cookie gifts.">
+  <meta name="keywords" content="Han's Cookies, Cookies Malaysia, Chocolate Chip Cookies Malaysia, Homemade Cookies Malaysia, Biskut Raya, Premium Cookies Malaysia, Cookie Gift Box Malaysia, Corporate Cookie Gifts">
+  <meta property="og:title" content="Han's Cookies | Happiness in Every Bite">
+  <meta property="og:description" content="Premium homemade cookies made for every occasion in Malaysia.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#home">Skip to content</a>
+
+<!-- ===== Navigation bar ===== -->
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#home" class="logo">🍪 Han's Cookies</a>
+    <nav id="main-nav" class="main-nav" aria-label="Main">
+      <a href="#home" data-i18n="nav_home">Home</a>
+      <a href="#about" data-i18n="nav_about">About Us</a>
+      <a href="#products" data-i18n="nav_products">Our Products</a>
+      <a href="#promos" data-i18n="nav_promos">Promotions</a>
+      <a href="#why" data-i18n="nav_why">Why Us</a>
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <select id="lang-select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="ms">Bahasa Melayu</option>
+        <option value="zh">中文</option>
+        <option value="ta">தமிழ்</option>
+      </select>
+      <button id="cart-open" class="cart-btn" aria-label="Open shopping cart">🛒 <span id="cart-count">0</span></button>
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Home / hero ===== -->
+<section id="home" class="hero">
+  <div class="container">
+    <div class="reveal">
+      <h1 data-i18n="hero_title">Happiness in Every Bite.</h1>
+      <p data-i18n="hero_sub">Discover delicious cookies made for every occasion.</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-primary" data-i18n="btn_shop">Shop Now</a>
+        <a href="#products" class="btn" data-i18n="btn_explore">Explore Our Cookies</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">🍪</div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section id="about" class="section">
+  <div class="container reveal">
+    <h2 data-i18n="nav_about">About Us</h2>
+    <div class="about-grid">
+      <div class="about-art" aria-hidden="true">🥣🍪🧁</div>
+      <div>
+        <p>[Replace with your brand story: how Han's Cookies began, your recipes and what makes your cookies special.]</p>
+        <p>[Describe your commitment to quality and taste, in your own words.]</p>
+        <p>[List your brand values, for example: Quality, Warmth, Sharing happiness.]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Products ===== -->
+<section id="products" class="section alt">
+  <div class="container reveal">
+    <h2 data-i18n="products_title">Our Products</h2>
+    <p class="notice" data-i18n="demo_notice">Demonstration products and prices. Replace them in products.js.</p>
+    <div class="toolbar">
+      <div class="chips" role="group" aria-label="Categories">
+        <button class="chip active" data-cat="all" data-i18n="cat_all">All Cookies</button>
+        <button class="chip" data-cat="bestsellers" data-i18n="cat_best">Bestsellers</button>
+        <button class="chip" data-cat="chocolate" data-i18n="cat_choc">Chocolate Cookies</button>
+        <button class="chip" data-cat="premium" data-i18n="cat_premium">Premium Cookies</button>
+        <button class="chip" data-cat="gift" data-i18n="cat_gift">Gift Boxes</button>
+        <button class="chip" data-cat="festive" data-i18n="cat_festive">Festive Collections</button>
+        <button class="chip" data-cat="corporate" data-i18n="cat_corp">Corporate Gifts</button>
+      </div>
+      <div class="search-sort">
+        <input id="search" type="search" data-i18n-ph="search_ph" placeholder="Search cookies…" aria-label="Search products">
+        <select id="sort" aria-label="Sort products">
+          <option value="default" data-i18n="sort_default">Sort: Default</option>
+          <option value="low" data-i18n="sort_low">Price: Low to High</option>
+          <option value="high" data-i18n="sort_high">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+    <div id="product-grid" class="grid"></div>
+  </div>
+</section>
+
+<!-- ===== Promotions ===== -->
+<section id="promos" class="section">
+  <div class="container">
+    <h2 data-i18n="promos_title">Special Promotions</h2>
+    <div id="promo-grid" class="grid"></div>
+  </div>
+</section>
+
+<!-- ===== Why choose us ===== -->
+<section id="why" class="section alt">
+  <div class="container">
+    <h2 data-i18n="why_title">Why Choose Han's Cookies?</h2>
+    <div id="why-grid" class="grid"></div>
+  </div>
+</section>
+
+<!-- ===== Reviews (demo) ===== -->
+<section id="reviews" class="section">
+  <div class="container reveal">
+    <h2>What Our Customers Say</h2>
+    <p class="fine">Demonstration reviews. Replace with genuine customer feedback before publishing.</p>
+    <div class="carousel">
+      <div id="review-track" class="carousel-track"></div>
+    </div>
+    <div class="carousel-nav">
+      <button id="prev-review" aria-label="Previous review">‹</button>
+      <button id="next-review" aria-label="Next review">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq" class="section alt">
+  <div class="container reveal">
+    <h2 data-i18n="faq_title">Frequently Asked Questions</h2>
+    <div id="faq-list" class="faq"></div>
+  </div>
+</section>
+
+<!-- ===== Corporate gifts ===== -->
+<section id="corporate" class="section">
+  <div class="container reveal corp">
+    <h2 data-i18n="corp_title">Corporate Gifts & Bulk Orders</h2>
+    <p>Corporate events · Wedding door gifts · Birthday parties · Festive hampers · Customised gift boxes · Wholesale · Agent and reseller enquiries</p>
+    <a id="quote-btn" class="btn btn-whatsapp" target="_blank" rel="noopener" data-i18n="btn_quote">Request Quotation</a>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="section alt">
+  <div class="container reveal">
+    <h2 data-i18n="contact_title">Contact Us</h2>
+    <div class="contact-grid">
+      <div>
+        <p><strong>Han's Cookies</strong></p>
+        <p>📍 <span data-biz="address"></span></p>
+        <p>🕒 <span data-biz="hours"></span></p>
+        <p>📞 <span data-biz="phone"></span></p>
+        <p>✉️ <a id="email-link" data-biz="email"></a></p>
+        <p>💬 <a id="contact-wa" target="_blank" rel="noopener">WhatsApp</a></p>
+        <p>🗺️ <a data-biz-href="maps" target="_blank" rel="noopener">Google Maps</a></p>
+      </div>
+      <div>
+        <p><strong>Follow us</strong></p>
+        <div class="socials">
+          <a data-biz-href="facebook" target="_blank" rel="noopener">Facebook</a>
+          <a data-biz-href="instagram" target="_blank" rel="noopener">Instagram</a>
+          <a data-biz-href="tiktok" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Policies (placeholders) ===== -->
+<section id="policies" class="section">
+  <div class="container reveal">
+    <h2>Policies</h2>
+    <div class="faq">
+      <details><summary>Delivery Policy</summary><p>[Add your delivery policy here.]</p></details>
+      <details><summary>Refund Policy</summary><p>[Add your refund policy here.]</p></details>
+      <details><summary>Privacy Policy</summary><p>[Add your privacy policy here.]</p></details>
+      <details><summary>Terms and Conditions</summary><p>[Add your terms and conditions here.]</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div><h3>🍪 Han's Cookies</h3><p>Happiness in Every Bite.</p></div>
+      <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About Us</a><a href="#products">Our Products</a><a href="#contact">Contact</a></div>
+      <div><h3>Categories</h3><a href="#products">Chocolate Cookies</a><a href="#products">Gift Boxes</a><a href="#products">Festive Collections</a><a href="#corporate">Corporate Gifts</a></div>
+      <div><h3>Contact</h3><p><span data-biz="phone"></span></p><p><span data-biz="email"></span></p></div>
+      <div><h3>Policies</h3><a href="#policies">Delivery Policy</a><a href="#policies">Refund Policy</a><a href="#policies">Privacy Policy</a><a href="#policies">Terms and Conditions</a></div>
+    </div>
+    <p class="copy">© <span id="year"></span> Han's Cookies. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ===== Shopping cart slide-out panel ===== -->
+<div id="overlay" class="overlay" hidden></div>
+<aside id="cart-panel" class="cart-panel" aria-label="Shopping cart" aria-hidden="true">
+  <div class="cart-head">
+    <h2 data-i18n="cart_title">Your Cart</h2>
+    <button id="cart-close" aria-label="Close cart">✕</button>
+  </div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="promo-row">
+    <input id="promo-input" data-i18n-ph="promo_ph" placeholder="Promo code" aria-label="Promo code">
+    <button id="apply-code" class="btn btn-small" data-i18n="btn_apply">Apply</button>
+  </div>
+  <p id="promo-msg" class="msg" role="status"></p>
+  <div id="cart-totals" class="totals"></div>
+  <button id="go-checkout" class="btn btn-primary full" data-i18n="btn_checkout">Checkout</button>
+</aside>
+
+<!-- ===== Checkout ===== -->
+<div id="checkout" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+  <div class="modal-box">
+    <button id="checkout-close" class="close-x" aria-label="Close checkout">✕</button>
+    <h2 id="checkout-title" data-i18n="checkout_title">Checkout</h2>
+    <form id="checkout-form" class="form" novalidate>
+      <label><span data-i18n="f_name">Name</span><input name="customer_name" autocomplete="name"></label>
+      <label><span data-i18n="f_phone">Contact number</span><input name="phone" type="tel" autocomplete="tel"></label>
+      <label><span data-i18n="f_email">Email</span><input name="email" type="email" autocomplete="email"></label>
+      <fieldset>
+        <legend data-i18n="f_method">Delivery or self-pickup</legend>
+        <label><input type="radio" name="fulfilment" value="delivery" checked> <span data-i18n="m_delivery">Delivery</span></label>
+        <label><input type="radio" name="fulfilment" value="pickup"> <span data-i18n="m_pickup">Self-pickup</span></label>
+      </fieldset>
+      <label id="address-row"><span data-i18n="f_address">Delivery address</span><textarea name="address" rows="2"></textarea></label>
+      <div class="two-col" id="postcode-row">
+        <label><span data-i18n="f_postcode">Postcode</span><input name="postcode" inputmode="numeric"></label>
+        <label><span data-i18n="f_state">State</span><input name="state"></label>
+      </div>
+      <label><span data-i18n="f_notes">Special requests</span><textarea name="notes" rows="2"></textarea></label>
+      <fieldset>
+        <legend data-i18n="f_pay">Payment method</legend>
+        <div id="pay-options" class="pay-options"></div>
+      </fieldset>
+      <div id="checkout-summary" class="summary"></div>
+      <p id="checkout-msg" class="msg error" role="alert"></p>
+      <button type="submit" class="btn btn-whatsapp full" data-i18n="btn_whatsapp">Place Order via WhatsApp</button>
+      <p class="fine">Payment is confirmed with Han's Cookies on WhatsApp. This website never collects card details.</p>
+    </form>
+  </div>
+</div>
+
+<!-- Floating WhatsApp button -->
+<a id="wa-float" class="wa-float" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">💬</a>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="products.js"></script>
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
